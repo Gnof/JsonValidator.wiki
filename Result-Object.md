@@ -16,4 +16,4 @@ The detailed result looks something like this:
 
 **validation-result**: is the overall pass / fail of the validation 
 
-**validation-details**: validation result object specific to the validation passed in. The validation result object has details on it's own page
+**validation-details**: validation result object specific to the validation passed in. The [[validation result object|Validation-Result-Object]] has details on it's own page
