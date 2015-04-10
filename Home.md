@@ -1,5 +1,3 @@
-## Json Validator Wiki
-
 This is a Utility library meant to make JSON operations, particularly 
 comparison of deserialized complex objects easier.
   
