@@ -15,6 +15,7 @@ The Json Validator takes in a JSON following this specific format:
 
 Passing in a (valid) validation object to the JsonValidator as well as a target JSON to validate it against will return you a boolean result. However, since you may want to know exactly what's going on with it in a programmatic way, it also returns to you a [[detailed result object|result-object]] for you to peruse.
 
+Notice that you can pass in a LIST of validation objects, as the resulting validation will return a hash of results for each one.
 
 ***
 
