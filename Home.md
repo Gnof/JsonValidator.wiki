@@ -7,3 +7,5 @@ enough (random false positives).
 
 The goal is to have as flexible a way to verify that this data is there
 without having to completely reproducing the data in a verification input.
+
+To get started, have a look at the [[Validation Object | Validation-Object]] and how to use it.
