@@ -1,7 +1,19 @@
-The result object returned to you after a valid Validation Object + target validation string has been passed to JsonValidator.validate() looks something like this:
+When JsonValidator.validate() is run, calling JsonValidator.getLastValidationDetail() returns a Result Object that is a JsonArray of key / value pairs.
+The key is the Json Validation Object used, and the value is the detailed results of the validation.
 
-    {
-        validation-result: <the result of your test>,
-        validation-details: [{
-     
-//TODO: Finish this.
+The detailed result looks something like this:
+
+
+    {{(validation used)}= 
+        {
+            validation-result: (true | false),
+            validation-details: {has-attribute: (true | false), match-value:(true | false) ...}
+        }
+    ...
+    }
+
+**_Attributes:_**
+
+**validation-result**: is the overall pass / fail of the validation 
+
+**validation-details**: validation result object specific to the validation passed in. The validation result object has details on it's own page
