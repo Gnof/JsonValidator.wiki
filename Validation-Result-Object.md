@@ -14,3 +14,7 @@ The Validation Result object is directly associated to a validation passed in to
     "composite-result":[list of Validation Result objects for EACH composite validation passed in]
     }
 
+
+Things to note:
+
+The 'composite-result' set is the result of the main validation that runs against the filtered context of the target JSON. That is, the composite validation is used to filter the target JSON to a specific context after which the main validation is run against it, and this is the result.
